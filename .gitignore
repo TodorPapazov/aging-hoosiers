@@ -5,13 +5,21 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Large raw & binary data (reproducible via make download && make build)
+# Large raw, binary, snapshot, and index artifacts (reproducible via make targets)
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
 data/mart/*.duckdb
 data/mart/*.duckdb.wal
+data/snapshots/*
+!data/snapshots/.gitkeep
+!data/snapshots/manifest.json
+data/index/*
+!data/index/.gitkeep
+
+# Local runtime traces
+outputs/traces.jsonl
 
 # OS / Editor
 .DS_Store

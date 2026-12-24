@@ -1,0 +1,211 @@
+[
+  {
+    "doc_id": "medicare_ltc",
+    "title": "Medicare.gov: Long-Term Care Coverage",
+    "source_url": "https://www.medicare.gov/coverage/long-term-care",
+    "topic": "medicare_coverage",
+    "format": "html",
+    "filename": "medicare_ltc.html",
+    "bytes": 113708,
+    "sha256": "cf58ac5d75dcc958be687d0b235b535b3853f5592e6bffc0de6c27e924842971",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "medicare_home_health",
+    "title": "Medicare.gov: Home Health Services Coverage",
+    "source_url": "https://www.medicare.gov/coverage/home-health-services",
+    "topic": "medicare_coverage",
+    "format": "html",
+    "filename": "medicare_home_health.html",
+    "bytes": 126209,
+    "sha256": "5e09993f976e7413ae301e3a56b091083dcb64ce07c9414921267f9278042f5d",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "medicare_snf",
+    "title": "Medicare.gov: Skilled Nursing Facility (SNF) Care",
+    "source_url": "https://www.medicare.gov/coverage/skilled-nursing-facility-care",
+    "topic": "medicare_coverage",
+    "format": "html",
+    "filename": "medicare_snf.html",
+    "bytes": 127491,
+    "sha256": "cc962c73465583e37568b8aa73a0f0731fb58a6e669faccaf7a242f61a5797c9",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "medicare_hospice",
+    "title": "Medicare.gov: Hospice Care Coverage",
+    "source_url": "https://www.medicare.gov/coverage/hospice-care",
+    "topic": "medicare_coverage",
+    "format": "html",
+    "filename": "medicare_hospice.html",
+    "bytes": 142544,
+    "sha256": "6c8e19ce8acabc06de028bb105038ad429f0c9c2bf3e96393dc1c0044e5c66ac",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "medicare_home_health_booklet",
+    "title": "CMS / Medicare Publication 10969: Medicare and Home Health Care",
+    "source_url": "https://www.medicare.gov/publications/10969-medicare-and-home-health-care.pdf",
+    "topic": "medicare_coverage",
+    "format": "pdf",
+    "filename": "medicare_home_health_booklet.pdf",
+    "bytes": 2788615,
+    "sha256": "b9aeb0bf355cb8d955791853b638b270916c1d2414f8f5dabb10dda92315470a",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_home",
+    "title": "Indiana PathWays for Aging: Program Overview",
+    "source_url": "https://www.in.gov/pathways/",
+    "topic": "indiana_pathways",
+    "format": "html",
+    "filename": "in_pathways_home.html",
+    "bytes": 93498,
+    "sha256": "f717af15063bc2d56eb8e9997306c6f12f4ffabd681fb34ea4ef828a60c9c751",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_eligibility",
+    "title": "Indiana PathWays for Aging: Who Is Eligible",
+    "source_url": "https://www.in.gov/pathways/who-is-eligible-for-the-pathways-program",
+    "topic": "indiana_pathways",
+    "format": "html",
+    "filename": "in_pathways_eligibility.html",
+    "bytes": 39289,
+    "sha256": "a3b53a954bda483b2a8737f0fad6154397548b12fd3a60b553eeab6c640e4a9d",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_faq",
+    "title": "Indiana PathWays for Aging: Frequently Asked Questions",
+    "source_url": "https://www.in.gov/pathways/frequently-asked-questions",
+    "topic": "indiana_pathways",
+    "format": "html",
+    "filename": "in_pathways_faq.html",
+    "bytes": 203276,
+    "sha256": "c61a45e9eb686fa268591135ab9606c97c3f53549bcf8f2f26f8427cc2ed9488",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_members",
+    "title": "Indiana PathWays for Aging: Members and Caregivers",
+    "source_url": "https://www.in.gov/pathways/members-and-caregivers",
+    "topic": "indiana_pathways",
+    "format": "html",
+    "filename": "in_pathways_members.html",
+    "bytes": 57644,
+    "sha256": "a2cc92a92f4f261efc87840da1c8e53f0304a117cc2fe2ca8d0b772f6dd1deaf",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_docs",
+    "title": "Indiana PathWays for Aging: Important Information and Documents",
+    "source_url": "https://www.in.gov/pathways/important-information-and-documents",
+    "topic": "indiana_pathways",
+    "format": "html",
+    "filename": "in_pathways_docs.html",
+    "bytes": 42071,
+    "sha256": "9e630d20fbc894200a0034a88370dca5dca627392b9595abfc429d82a2d71ad4",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_pathways_waiver_pdf",
+    "title": "Indiana FSSA: CMS-Approved PathWays for Aging 1915(c) Waiver (July 2025)",
+    "source_url": "https://www.in.gov/dA/6c87ed28cd/PW-July2025.PDF?language_id=1",
+    "topic": "indiana_pathways",
+    "format": "pdf",
+    "filename": "in_pathways_waiver_pdf.pdf",
+    "bytes": 10585476,
+    "sha256": "738a39b2b7d4d5a0d07aef7f0877e1ad9ebb42370a9244cff42faabd753f2c0a",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_ad_waiver",
+    "title": "Indiana Medicaid: Aged and Disabled (A&D) Waiver",
+    "source_url": "https://www.in.gov/medicaid/members/home-and-community-based-services/aged-and-disabled-waiver/",
+    "topic": "indiana_medicaid_waivers",
+    "format": "html",
+    "filename": "in_ad_waiver.html",
+    "bytes": 99115,
+    "sha256": "ebc09be1300210e14182a2e66fb0d791dda720ae8caa527c97733df192688d5c",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_hcbs_waitlist",
+    "title": "Indiana FSSA DDARS: HCBS Waiver Waiting List Information",
+    "source_url": "https://www.in.gov/fssa/ddars/resources/individuals/hcbs-waiver-waiting-list-information",
+    "topic": "indiana_medicaid_waivers",
+    "format": "html",
+    "filename": "in_hcbs_waitlist.html",
+    "bytes": 100223,
+    "sha256": "d45a63007b5bfcf06887486e8156d31d72082a1d02db99654c33527ab0225f65",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_dsw_plan_pdf",
+    "title": "Indiana FSSA: Direct Service Workforce (DSW) Plan & Report",
+    "source_url": "https://www.in.gov/dA/0d77711a97/2022DSWReport_FINAL.pdf?language_id=1",
+    "topic": "indiana_workforce",
+    "format": "pdf",
+    "filename": "in_dsw_plan_pdf.pdf",
+    "bytes": 2998751,
+    "sha256": "7b260b0d1ca1e2b6d06f75834b9edf1017e091b8f8430c5ac5448fcc2ab0d22c",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_bureau_better_aging",
+    "title": "Indiana FSSA: Bureau of Better Aging (BBA)",
+    "source_url": "https://www.in.gov/fssa/ddars/bba/",
+    "topic": "indiana_aaa_resources",
+    "format": "html",
+    "filename": "in_bureau_better_aging.html",
+    "bytes": 81949,
+    "sha256": "2045c33525c27199a54ff46c1328f01bb3eda2cd0eb4718e4c7a8c69c9c0b0f2",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "in_aaa_map_pdf",
+    "title": "Indiana FSSA: Area Agencies on Aging (AAA) Service Area Map & Directory",
+    "source_url": "https://www.in.gov/fssa/ddars/files/AAA_Map.pdf",
+    "topic": "indiana_aaa_resources",
+    "format": "pdf",
+    "filename": "in_aaa_map_pdf.pdf",
+    "bytes": 1413240,
+    "sha256": "a32e3a0cebcbce99608a684035a46c983be2a270aeffdc00fcfc75ae404f4ba8",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "cicoa_waivers",
+    "title": "CICOA: Indiana Medicaid Waivers & PathWays Guide",
+    "source_url": "https://cicoa.org/resource-center/medicaid-waivers/",
+    "topic": "indiana_aaa_resources",
+    "format": "html",
+    "filename": "cicoa_waivers.html",
+    "bytes": 213076,
+    "sha256": "b94f4983d8e6c084fe7ca09fcfda4efbc48509b657dc94cc09dbc9b05ebd4650",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "cicoa_adrc",
+    "title": "CICOA: Aging and Disability Resource Center (ADRC) Overview",
+    "source_url": "https://cicoa.org/resource-center/aging-disability-resource-center-overview/",
+    "topic": "indiana_aaa_resources",
+    "format": "html",
+    "filename": "cicoa_adrc.html",
+    "bytes": 227143,
+    "sha256": "3a92e16ab90950ee8be78e7d382bd938d079830cdb25e1a365ecfb138d8f3607",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  },
+  {
+    "doc_id": "cicoa_solutions_guide_pdf",
+    "title": "CICOA: 2024 Solutions Guide for Older Adults & Caregivers",
+    "source_url": "https://cicoa.org/wp-content/uploads/2024/01/2024-Solutions-Guide-Final.pdf",
+    "topic": "indiana_aaa_resources",
+    "format": "pdf",
+    "filename": "cicoa_solutions_guide_pdf.pdf",
+    "bytes": 3112537,
+    "sha256": "a37673004642d7cc12daebc7d9527770dcd5c45ce7b60c31456d4ce90393344a",
+    "retrieved_at": "2026-12-24T04:46:15Z"
+  }
+]

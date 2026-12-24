@@ -71,3 +71,29 @@ make test      # Run pytest data quality suite against data/mart/care_gap.duckdb
 - **CMS Provider Data Catalog:** Care Compare Home Health Agencies & ZIP Service Areas (Oct 2026), Nursing Home Provider Info (Nov 2026), Payroll-Based Journal Daily Nurse Staffing (CY 2026 Q2)
 - **Bureau of Labor Statistics:** OEWS May 2025 (Occupation 31-1120: Home Health and Personal Care Aides — State & Indiana Metro/Nonmetro)
 - **University of Virginia Weldon Cooper Center:** National Population Projections V2026 (State-Level Midwest & U.S. Benchmarks)
+
+## Week 2: Production-Style GenAI / RAG + Validated Text-to-SQL Layer
+
+The `src/aging_hoosiers/rag/` package adds a CPU-friendly, citation-grounded Q&A layer over both the DuckDB Care-Gap mart and 19 official Medicare & Indiana eldercare policy documents:
+
+- **Policy Corpus (`rag/ingest_corpus.py`):** Snapshots 19 official HTML & PDF documents (Medicare.gov LTC/Home Health/SNF/Hospice + CMS Pub. 10969 booklet; Indiana PathWays overview/eligibility/FAQ/members/docs + CMS-approved July 2025 1915(c) Waiver PDF; Indiana A&D Waiver, HCBS Waiting List, DSW Workforce Plan PDF, Bureau of Better Aging, AAA Service Area Map PDF; CICOA Waivers, ADRC & 2024 Solutions Guide PDF) with SHA-256 hashes in `data/snapshots/manifest.json`, parsed into **1,039 section- and page-aware overlapping chunks** (`data/processed/rag_chunks.parquet`).
+- **CPU-Friendly Hybrid Retrieval (`rag/retriever.py`):** Combines **BM25** (`rank_bm25`) + **ONNX dense embeddings** (`fastembed` `BAAI/bge-small-en-v1.5`, 384-dim) fused via **Reciprocal Rank Fusion (RRF)** with a lightweight title/section lexical reranking boost and per-document diversity cap.
+- **Read-Only, AST-Validated Text-to-SQL (`rag/text_to_sql.py`):** Parses generated SQL with `sqlglot` (DuckDB dialect), allowing only single `SELECT` / `WITH ... SELECT` statements against the 4 allowlisted mart tables, blocking all DDL/DML/file-read/extension commands (`DROP`, `DELETE`, `INSERT`, `UPDATE`, `COPY`, `ATTACH`, `PRAGMA`, `LOAD`, `read_csv`, `read_parquet`, `httpfs`, etc.), capping `LIMIT <= 100`, and executing in `read_only=True` mode. Supports OpenAI-compatible / xAI Grok APIs (`XAI_API_KEY` or `OPENAI_API_KEY`) with a deterministic offline fallback.
+- **Router, Guardrails, Citations & Tracing (`rag/router.py`, `pipeline.py`, `tracing.py`, `cli.py`):** Routes every query into `numeric`, `policy`, `hybrid`, or `out_of_scope` (refusing personal medical, legal/estate, or unrelated asks), attaches strict inline citations (`[1]`, `[2]`, ...), and logs structured JSONL traces to `outputs/traces.jsonl`.
+
+### CLI Examples
+
+```bash
+# Build policy corpus + hybrid BM25/ONNX index
+.venv/bin/python -m aging_hoosiers.rag.ingest_corpus
+.venv/bin/python -m aging_hoosiers.rag.retriever
+
+# Ask a Medicare/Indiana policy question
+.venv/bin/python -m aging_hoosiers.rag.cli "Does Medicare pay for long-term custodial nursing home care?"
+
+# Ask a hybrid Indiana county + PathWays question
+.venv/bin/python -m aging_hoosiers.rag.cli "In Lake County, what is the projected 80+ growth and who is eligible for Indiana PathWays for Aging?"
+
+# Run the combined Week 1 + Week 2 pytest suite (45 tests)
+.venv/bin/pytest -v
+```

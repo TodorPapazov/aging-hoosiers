@@ -6,8 +6,12 @@ DATA_PROCESSED = ROOT / "data" / "processed"
 DATA_MART = ROOT / "data" / "mart"
 DATA_SAMPLE = ROOT / "data" / "sample"
 SQL_DIR = ROOT / "sql"
+DATA_SNAPSHOTS = ROOT / "data" / "snapshots"
+DATA_INDEX = ROOT / "data" / "index"
 OUTPUTS_DIR = ROOT / "outputs"
 MART_DB = DATA_MART / "care_gap.duckdb"
+RAG_CHUNKS_PATH = DATA_PROCESSED / "rag_chunks.parquet"
+TRACES_PATH = OUTPUTS_DIR / "traces.jsonl"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "

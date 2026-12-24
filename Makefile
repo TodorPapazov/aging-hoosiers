@@ -1,4 +1,4 @@
-.PHONY: setup download build map test all clean
+.PHONY: setup download build map rag-build test all clean
 
 PYTHON := .venv/bin/python
 PYTEST := .venv/bin/pytest
@@ -20,7 +20,11 @@ build:
 map:
 	$(PYTHON) -m aging_hoosiers.viz_map
 
+rag-build:
+	$(PYTHON) -m aging_hoosiers.rag.ingest_corpus
+	$(PYTHON) -m aging_hoosiers.rag.retriever
+
 test:
 	$(PYTEST) -v
 
-all: build map test
+all: build map rag-build test

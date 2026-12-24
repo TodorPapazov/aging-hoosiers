@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aging-hoosiers"
-version = "0.1.0"
+version = "0.2.0"
 description = "Who Will Care for Aging Hoosiers? Indiana county eldercare supply vs. demand mart, map, and production-style GenAI assistant."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -20,6 +20,11 @@ dependencies = [
     "geopandas>=1.0.0",
     "plotly>=5.24.0",
     "scipy>=1.14.0",
+    "pypdf>=5.1.0",
+    "rank-bm25>=0.2.2",
+    "fastembed>=0.5.0",
+    "sqlglot>=25.20.0",
+    "openai>=1.50.0",
 ]
 
 [project.optional-dependencies]
