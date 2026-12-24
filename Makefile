@@ -1,4 +1,4 @@
-.PHONY: setup download build map rag-build test all clean
+.PHONY: setup download build map rag-build app test all clean
 
 PYTHON := .venv/bin/python
 PYTEST := .venv/bin/pytest
@@ -23,6 +23,9 @@ map:
 rag-build:
 	$(PYTHON) -m aging_hoosiers.rag.ingest_corpus
 	$(PYTHON) -m aging_hoosiers.rag.retriever
+
+app:
+	.venv/bin/streamlit run app/streamlit_app.py
 
 test:
 	$(PYTEST) -v

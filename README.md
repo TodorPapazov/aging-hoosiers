@@ -97,3 +97,19 @@ The `src/aging_hoosiers/rag/` package adds a CPU-friendly, citation-grounded Q&A
 # Run the combined Week 1 + Week 2 pytest suite (45 tests)
 .venv/bin/pytest -v
 ```
+
+## Interactive Streamlit App (`app/streamlit_app.py`)
+
+![Streamlit App Preview](outputs/streamlit_app_preview.png)
+
+Launch the interactive 3-tab Indiana Care-Gap Map & Grounded GenAI Assistant locally:
+
+```bash
+make app
+# or directly:
+.venv/bin/streamlit run app/streamlit_app.py
+```
+
+- **Tab 1 — Indiana Care-Gap Map & County Inspector:** Interactive 92-county Plotly choropleth across 7 eldercare metrics, quick-select county presets (Lake #1, Putnam / WSJ feature, Parke 0 NH, Hamilton fastest growth, Brown oldest by 2040), 2020–2050 80+ projection curve, Indiana vs. Midwest/U.S. supply benchmarks, and a searchable 92-county table.
+- **Tab 2 — "Ask the Map" GenAI Assistant:** Chat UI backed by `AgingHoosiersPipeline` with 4 starter prompts (`hybrid`, `numeric`, `policy`, `out_of_scope`), route/latency/provider badges, expandable **Sources & Citations** (clickable URLs, sections, PDF pages), and expandable **Validated SQL & Query Results**.
+- **Tab 3 — Observability & Traces:** Live metrics, route distribution chart, and recent-traces table read from `outputs/traces.jsonl`.

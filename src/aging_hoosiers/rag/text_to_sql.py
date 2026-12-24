@@ -68,7 +68,7 @@ Available read-only DuckDB mart tables (ONLY these 4 tables are allowed):
    hh_agencies_serving, hh_agencies_with_aide, hh_agencies_per_1k_80p_2040,
    nh_facility_count, nh_certified_beds, nh_beds_per_1k_80p_2040, aide_hprd, nurse_hprd
 2. mart_county_projections (651 rows: 92 Indiana counties + Indiana state, years 2020..2050 every 5 years):
-   county_fips, area_name, is_state (boolean), year, pop_total, pop_65_plus, pop_80_plus, share_65_plus, share_80_plus
+   county_fips, county_name, is_state (boolean), year, pop_total, pop_65_plus, pop_80_plus, share_65_plus, share_80_plus
 3. mart_state_benchmarks (53 rows: 50 states + DC + 'MW' Midwest + 'US' United States):
    state_abbr, state_name, share_65_plus_2025, share_80_plus_2025, cooper_growth_80p_2020_2040,
    aide_employment, aide_hourly_median, aides_per_1k_80p_2025, nh_beds_per_1k_80p_2025, pbj_aide_hprd_weighted
@@ -254,10 +254,10 @@ def _deterministic_sql(question: str, db_path: Path = MART_DB) -> str:
         if any(k in q for k in ("trajectory", "2020", "2030", "2050", "over time", "by year")):
             in_list = ", ".join("'" + c.replace("'", "''") + "'" for c in counties)
             return (
-                "SELECT area_name, year, pop_total, pop_65_plus, pop_80_plus, "
+                "SELECT county_name, year, pop_total, pop_65_plus, pop_80_plus, "
                 "ROUND(share_65_plus * 100, 1) AS pct_65_plus, ROUND(share_80_plus * 100, 1) AS pct_80_plus "
-                f"FROM mart_county_projections WHERE area_name IN ({in_list}) "
-                "ORDER BY area_name, year LIMIT 50"
+                f"FROM mart_county_projections WHERE county_name IN ({in_list}) "
+                "ORDER BY county_name, year LIMIT 50"
             )
         in_list = ", ".join("'" + c.replace("'", "''") + "'" for c in counties)
         return (
