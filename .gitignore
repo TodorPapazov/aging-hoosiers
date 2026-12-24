@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Large raw & binary data (reproducible via make download && make build)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/mart/*.duckdb
+data/mart/*.duckdb.wal
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
