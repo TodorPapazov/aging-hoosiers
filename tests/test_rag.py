@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+
 import json
 
 import pandas as pd
 import pytest
+
+pytestmark = pytest.mark.requires_full_data
 
 from aging_hoosiers.config import DATA_SNAPSHOTS, RAG_CHUNKS_PATH
 from aging_hoosiers.rag.retriever import HybridRetriever

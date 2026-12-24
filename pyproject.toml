@@ -39,3 +39,6 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+    "requires_full_data: tests that require local DuckDB mart, snapshots, and hybrid index",
+]

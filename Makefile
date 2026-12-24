@@ -1,4 +1,4 @@
-.PHONY: setup download build map rag-build app test all clean
+.PHONY: setup download build map rag-build app eval test test-ci all clean
 
 PYTHON := .venv/bin/python
 PYTEST := .venv/bin/pytest
@@ -26,6 +26,12 @@ rag-build:
 
 app:
 	.venv/bin/streamlit run app/streamlit_app.py
+
+eval:
+	$(PYTHON) -m aging_hoosiers.eval.run_eval
+
+test-ci:
+	$(PYTEST) -v -m "not requires_full_data"
 
 test:
 	$(PYTEST) -v

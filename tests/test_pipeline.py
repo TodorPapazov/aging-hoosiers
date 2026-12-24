@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+
 import json
 from pathlib import Path
 
 import pytest
+
+pytestmark = pytest.mark.requires_full_data
 
 from aging_hoosiers.rag.pipeline import AgingHoosiersPipeline
 from aging_hoosiers.rag.router import classify_query

@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+
 from pathlib import Path
 
 import duckdb
 import pytest
+
+pytestmark = pytest.mark.requires_full_data
 
 MART_PATH = Path(__file__).resolve().parents[1] / "data" / "mart" / "care_gap.duckdb"
 

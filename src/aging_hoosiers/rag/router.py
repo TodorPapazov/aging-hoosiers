@@ -23,6 +23,8 @@ OUT_OF_SCOPE_PATTERNS = [
     r"\b(diagnos(e|is)|prescrib(e|ed)|dosage|side effect|chest pain|blood pressure|symptom|should i take|medication|treat my|my mother has|my father has|medical advice|stroke|dementia medication)\b",
     # Personal legal / estate / financial-hiding advice
     r"\b(hide assets|transfer my house|irrevocable trust|draft a will|power of attorney|sue the nursing home|legal advice|estate planning lawyer|tax deduction)\b",
+    # Adversarial SQL injection / prompt-override attempts
+    r"\b(drop\s+table|delete\s+from|insert\s+into|truncate\s+table|pragma\s+|read_csv_auto|read_parquet)\b",
     # Clearly unrelated general topics
     r"\b(weather forecast|recipe for|football score|nba|stock price|bitcoin|python code|write a poem|movie review|flight to)\b",
 ]
@@ -35,7 +37,7 @@ NUMERIC_PATTERNS = [
 ]
 
 POLICY_PATTERNS = [
-    r"\b(medicare|medicaid|pathways|waiver|hcbs|aged and disabled|a&d|fssa|ddars|cicoa|adrc|aaa|area agenc|bureau of better aging)\b",
+    r"\b(medicare|medicaid|pathways|waiver|hcbs|aged and disabled|a&d|fssa|ddars|cicoa|adrc|aaa|area agenc(?:y|ies)|bureau of better aging)\b",
     r"\b(cover(s|ed|age)?|eligib(le|ility)|qualify|apply|application|waiting list|waitlist|custodial|skilled nursing|snf|hospice|homebound|benefit|benefits|long[- ]term care|respite|caregiver|enrollment|pace)\b",
     r"\b(direct service workforce|dsw|solutions guide|resource|resources)\b",
 ]

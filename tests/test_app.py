@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import pytest
+pytestmark = pytest.mark.requires_full_data
+
 from pathlib import Path
 
 from streamlit.testing.v1 import AppTest

@@ -48,6 +48,7 @@ def test_allows_valid_select_and_caps_limit() -> None:
     assert "LIMIT 100" in safe_sql.upper()
 
 
+@pytest.mark.requires_full_data
 def test_allows_cte_with_select_and_executes_read_only() -> None:
     cte_sql = """
     WITH top5 AS (
@@ -64,6 +65,7 @@ def test_allows_cte_with_select_and_executes_read_only() -> None:
     assert res.rows[0]["county_name"] == "Lake County"
 
 
+@pytest.mark.requires_full_data
 def test_deterministic_numeric_queries_cover_counties_and_benchmarks() -> None:
     r_putnam = answer_numeric_query("How does Greencastle / Putnam County rank?", use_llm=False)
     assert r_putnam.row_count == 1
